@@ -1,6 +1,19 @@
 # AIVish
 Generate voice cloned audio recordings using tortoise-tts for security awareness testing.
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.**
+>
+> AIVish was built on [tortoise-tts](https://github.com/neonbjb/tortoise-tts),
+which was a decent voice cloning model at the time. AI speech generation has
+advanced so much since then that it is now far out of date, and its output
+does not reflect what a current attacker could produce. Don't use it to judge
+how convincing a modern vishing attempt can be.
+>
+> The code remains available, read-only, for reference. There will be no
+further updates or fixes, issues and pull requests are closed, and
+installation may break as dependencies change.
+
 # Disclaimer
 As with any pentesting tool, this should only be used with proper authorization during security awareness training (phishing/vishing). There are a number of checks to prevent abusive use of the tool for anything related to extortion, threats, slurs and foul language, and anything sexual or content related to war and terrorism.
 
